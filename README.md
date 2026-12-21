@@ -62,3 +62,14 @@ The project uses Python, PostgreSQL, and Power BI to perform data exploration, S
 
 ## Conclusion
 This project demonstrates an end-to-end data analytics workflow, from dataset exploration and SQL querying to interactive dashboard development. It provides insights into marketplace performance and supports data-driven business decisions.
+
+## Dashboard Preview
+
+### 1. Executive Overview
+![Executive Overview](Dashboard_Screenshots/01_Executive_Overview.png)
+
+### 2. Sales & Category Analysis
+![Sales & Category Analysis](Dashboard_Screenshots/02_Sales_Category_Analysis.png)
+
+### 3. Order & Customer Analysis
+![Order & Customer Analysis](Dashboard_Screenshots/03Order_Customer_Analysis.png)
