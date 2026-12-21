@@ -1,0 +1,394 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Swati Shelke | Data Analyst Portfolio</title>
+<meta name="description" content="Swati Shelke's Data Analyst Portfolio showcasing Python, SQL, PostgreSQL and Power BI projects.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --bg:#080f1e;
+  --surface:#111f33;
+  --card:#152941;
+  --cyan:#42e5d2;
+  --blue:#4d9fff;
+  --text:#edf3ff;
+  --muted:#9eafc6;
+  --border:#293e55;
+}
+* {margin:0;padding:0;box-sizing:border-box}
+html {scroll-behavior:smooth}
+body {
+  background:var(--bg);
+  color:var(--text);
+  font-family:'DM Sans',sans-serif;
+  line-height:1.7;
+}
+a {text-decoration:none;color:inherit}
+.container {width:min(1160px,90%);margin:auto}
+nav {
+  display:flex;justify-content:space-between;align-items:center;
+  padding:22px 0;border-bottom:1px solid var(--border);
+}
+.logo {
+  font:700 28px 'Space Grotesk';
+  color:var(--cyan);letter-spacing:-2px;
+  padding:5px 12px;border-radius:10px;
+  border:1px solid #42e5d255;
+  background:linear-gradient(135deg,#142b40,#0b1728);
+  text-shadow:0 0 18px #42e5d288;
+  box-shadow:0 0 20px #42e5d21c;
+}
+nav ul {display:flex;gap:27px;list-style:none}
+nav ul a {color:#bdcadd;font-size:14px;transition:.3s}
+nav ul a:hover {color:var(--cyan)}
+
+.hero {
+  min-height:650px;
+  padding:100px 0 85px;
+  display:grid;
+  grid-template-columns:1.15fr .85fr;
+  align-items:center;
+  gap:65px;
+}
+.eyebrow {
+  color:var(--cyan);font-size:13px;
+  letter-spacing:3px;font-weight:700;
+}
+h1 {
+  font:700 clamp(44px,6vw,72px)/1.12 'Space Grotesk';
+  margin:22px 0;
+  letter-spacing:-3px;
+}
+h1 span {
+  color:var(--cyan);
+  text-shadow:0 0 35px #42e5d244;
+}
+.hero-description {
+  color:var(--muted);font-size:17px;max-width:600px;
+}
+.actions {display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}
+.btn {
+  display:inline-block;padding:12px 22px;
+  border-radius:8px;font-weight:700;font-size:14px;
+  transition:.3s;
+}
+.primary {background:var(--cyan);color:#071522}
+.primary:hover {transform:translateY(-3px);box-shadow:0 8px 25px #42e5d244}
+.secondary {border:1px solid #52647c;color:var(--text)}
+.secondary:hover {border-color:var(--cyan);color:var(--cyan)}
+
+.analytics-card {
+  position:relative;overflow:hidden;
+  border:1px solid #31516b;
+  background:linear-gradient(145deg,#172d46,#101c30);
+  border-radius:22px;padding:30px;
+  box-shadow:0 25px 75px #00d5c51c;
+}
+.analytics-card:before {
+  content:"";position:absolute;
+  width:180px;height:180px;border-radius:50%;
+  background:#42e5d218;filter:blur(45px);
+  top:-80px;right:-50px;
+}
+.card-label {
+  color:var(--cyan);font-size:12px;
+  font-weight:700;letter-spacing:2px;
+  position:relative;
+}
+.card-heading {
+  font:600 23px 'Space Grotesk';
+  margin:15px 0 5px;position:relative;
+}
+.card-sub {color:var(--muted);font-size:13px}
+.tool-row {
+  display:flex;justify-content:space-between;
+  align-items:center;padding:16px 0;
+  border-bottom:1px solid #2a3e54;
+}
+.tool-row:last-child {border:0}
+.tool-row span {color:#dce8f8}
+.tool-row strong {
+  color:var(--cyan);
+  font:600 22px 'Space Grotesk';
+}
+.mini-chart {
+  height:90px;display:flex;align-items:end;
+  gap:12px;margin-top:25px;padding:10px 5px 0;
+  border-bottom:1px solid #476077;
+}
+.mini-chart i {
+  display:block;flex:1;border-radius:5px 5px 0 0;
+  background:linear-gradient(to top,#138f93,var(--cyan));
+  animation:rise 1.2s ease both;
+}
+@keyframes rise {from{height:0}to{height:var(--height)}}
+section {padding:75px 0}
+.section-label {
+  color:var(--cyan);font-size:12px;
+  letter-spacing:2px;font-weight:700;
+}
+.section-title {
+  font:700 36px 'Space Grotesk';margin:8px 0;
+}
+.section-sub {color:var(--muted);margin-bottom:30px}
+.panel {
+  background:var(--surface);
+  border:1px solid var(--border);
+  padding:28px;border-radius:15px;
+  color:#c1cddd;
+}
+.skills {
+  display:grid;grid-template-columns:repeat(4,1fr);gap:15px;
+}
+.skill {
+  background:var(--surface);
+  border:1px solid var(--border);
+  padding:19px;border-radius:11px;
+  transition:.3s;
+}
+.skill:hover {
+  border-color:var(--cyan);
+  transform:translateY(-4px);
+}
+.skill strong {display:block;color:var(--cyan);font-size:17px}
+.skill span {font-size:12px;color:var(--muted)}
+.project-card {
+  background:linear-gradient(140deg,#142a42,#101c30);
+  border:1px solid #31506a;border-radius:17px;padding:30px;
+}
+.project-top {
+  display:flex;justify-content:space-between;
+  align-items:center;gap:20px;flex-wrap:wrap;
+}
+.project-number {color:var(--cyan);font-size:12px;letter-spacing:2px}
+.project-card h3 {font:700 27px 'Space Grotesk';margin:8px 0}
+.project-card p {color:var(--muted)}
+.project-stats {
+  display:grid;grid-template-columns:repeat(3,1fr);
+  gap:15px;margin:25px 0;
+}
+.stat {
+  padding:20px;background:#0c192b;
+  border:1px solid var(--border);border-radius:11px;
+}
+.stat strong {
+  display:block;color:var(--cyan);
+  font:700 25px 'Space Grotesk';
+}
+.stat span {font-size:12px;color:var(--muted)}
+.tags {display:flex;flex-wrap:wrap;gap:9px;margin-top:20px}
+.tags span {
+  background:#1b3449;color:#bcece8;
+  border:1px solid #31576a;
+  border-radius:20px;padding:5px 13px;font-size:12px;
+}
+.gallery {display:grid;gap:25px}
+.shot {
+  background:var(--surface);
+  border:1px solid var(--border);
+  border-radius:14px;overflow:hidden;
+  transition:.3s;
+}
+.shot:hover {transform:translateY(-4px);border-color:var(--cyan)}
+.shot img {display:block;width:100%;height:auto}
+.shot h3 {padding:15px 20px;font:600 17px 'Space Grotesk'}
+.insights {display:grid;grid-template-columns:1fr 1fr;gap:15px}
+.insight {
+  background:#14253a;border:1px solid var(--border);
+  border-radius:11px;padding:18px;color:#c5d3e3;
+}
+.insight span {color:var(--cyan);font-weight:700;margin-right:8px}
+.contact-card {
+  background:linear-gradient(135deg,#142b43,#101b30);
+  border:1px solid #31516b;border-radius:16px;padding:30px;
+}
+.contact-card p {margin:12px 0;color:#c2d0e0}
+.contact-card a {color:var(--cyan)}
+footer {
+  border-top:1px solid var(--border);
+  padding:28px 0;text-align:center;
+  color:var(--muted);font-size:13px;
+}
+@media(max-width:800px) {
+  .hero {grid-template-columns:1fr;padding:65px 0;gap:40px}
+  .skills {grid-template-columns:repeat(2,1fr)}
+  .project-stats {grid-template-columns:1fr}
+  .insights {grid-template-columns:1fr}
+  nav {align-items:flex-start;gap:20px}
+  nav ul {gap:12px;flex-wrap:wrap;justify-content:flex-end}
+}
+@media(max-width:480px) {
+  nav {flex-direction:column}
+  h1 {letter-spacing:-2px}
+}
+</style>
+</head>
+
+<body>
+<div class="container">
+
+<nav>
+  <a href="#" class="logo">SS.</a>
+  <ul>
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#project">Project</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<header class="hero">
+  <div>
+    <div class="eyebrow">DATA ANALYST PORTFOLIO</div>
+    <h1>Hi, I'm <span>Swati.</span><br>I turn data into insights.</h1>
+    <p class="hero-description">
+      I'm an aspiring Data Analyst with hands-on experience in Python,
+      SQL, PostgreSQL and Power BI. I enjoy exploring data and turning
+      it into meaningful business insights.
+    </p>
+    <div class="actions">
+      <a href="#project" class="btn primary">Explore My Work ↗</a>
+      <a href="https://github.com/SWATishelkegithub" target="_blank" rel="noopener" class="btn secondary">GitHub Profile ↗</a>
+    </div>
+  </div>
+
+  <div class="analytics-card">
+    <div class="card-label">DATA • ANALYZE • INSIGHTS</div>
+    <div class="card-heading">My Analytics Toolkit</div>
+    <div class="card-sub">Tools I use to explore and understand data</div>
+    <div class="tool-row"><span>Python</span><strong>01</strong></div>
+    <div class="tool-row"><span>SQL & PostgreSQL</span><strong>02</strong></div>
+    <div class="tool-row"><span>Power BI</span><strong>03</strong></div>
+
+    <div class="mini-chart">
+      <i style="--height:35%"></i>
+      <i style="--height:65%"></i>
+      <i style="--height:48%"></i>
+      <i style="--height:85%"></i>
+      <i style="--height:70%"></i>
+      <i style="--height:100%"></i>
+      <i style="--height:78%"></i>
+    </div>
+  </div>
+</header>
+
+<section id="about">
+  <div class="section-label">GET TO KNOW ME</div>
+  <h2 class="section-title">About Me.</h2>
+  <p class="section-sub">My journey into data analytics</p>
+  <div class="panel">
+    I have completed my graduation and am building practical skills in
+    data analytics. Through hands-on projects, I have worked with data
+    exploration, SQL queries, database management and interactive Power BI
+    dashboards. I am eager to apply these skills to real-world business
+    problems and continue growing as a Data Analyst.
+  </div>
+</section>
+
+<section id="skills">
+  <div class="section-label">WHAT I WORK WITH</div>
+  <h2 class="section-title">Skills & Technologies.</h2>
+  <p class="section-sub">Tools and technologies used in my analytics projects.</p>
+  <div class="skills">
+    <div class="skill"><strong>Python</strong><span>Data analysis</span></div>
+    <div class="skill"><strong>Pandas</strong><span>Data manipulation</span></div>
+    <div class="skill"><strong>NumPy</strong><span>Numerical analysis</span></div>
+    <div class="skill"><strong>Matplotlib</strong><span>Data visualization</span></div>
+    <div class="skill"><strong>SQL</strong><span>Querying data</span></div>
+    <div class="skill"><strong>PostgreSQL</strong><span>Database management</span></div>
+    <div class="skill"><strong>Power BI</strong><span>Interactive dashboards</span></div>
+    
+  </div>
+</section>
+
+<section id="project">
+  <div class="section-label">FEATURED WORK</div>
+  <h2 class="section-title">Project Spotlight.</h2>
+  <p class="section-sub">An end-to-end marketplace analytics project.</p>
+
+  <div class="project-card">
+    <div class="project-top">
+      <div>
+        <div class="project-number">01 / DATA ANALYTICS PROJECT</div>
+        <h3>Marketplace Performance Analysis</h3>
+        <p>Amazon · Flipkart · Nykaa | 2024–2025</p>
+      </div>
+      <a class="btn primary" href="https://github.com/SWATishelkegithub/Marketplace-Performance-Analysis" target="_blank" rel="noopener">View GitHub Project ↗</a>
+    </div>
+
+    <p style="margin-top:22px">
+      Analyzed 50,000 simulated marketplace orders to compare revenue,
+      sales trends, product categories, order status and marketplace
+      performance using Python, PostgreSQL and Power BI.
+    </p>
+
+    <div class="project-stats">
+      <div class="stat"><strong>50,000</strong><span>Orders analyzed</span></div>
+      <div class="stat"><strong>03</strong><span>Marketplaces compared</span></div>
+      <div class="stat"><strong>2024–25</strong><span>Analysis period</span></div>
+    </div>
+
+    <div class="tags">
+      <span>Python</span><span>Pandas</span><span>SQL</span>
+      <span>PostgreSQL</span><span>Power BI</span>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="section-label">PROJECT VISUALS</div>
+  <h2 class="section-title">Dashboard Gallery.</h2>
+  <p class="section-sub">Three views of my Marketplace Performance Analysis dashboard.</p>
+
+  <div class="gallery">
+    <div class="shot">
+      <img src="assets/01_Executive_Overview.png" alt="Executive Overview dashboard">
+      <h3>01 — Executive Overview</h3>
+    </div>
+    <div class="shot">
+      <img src="assets/03_Order_Customer_Analysis.png" alt="Order and Customer Analysis dashboard">
+      <h3>02 — Order & Customer Analysis</h3>
+    </div>
+    <div class="shot">
+      <img src="assets/02_Sales_Category_Analysis.png" alt="Sales and Category Analysis dashboard">
+      <h3>03 — Sales & Category Analysis</h3>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="section-label">BUSINESS UNDERSTANDING</div>
+  <h2 class="section-title">Key Project Insights.</h2>
+  <p class="section-sub">A few findings from the marketplace analysis.</p>
+  <div class="insights">
+    <div class="insight"><span>01</span> Amazon contributed the highest share of total revenue.</div>
+    <div class="insight"><span>02</span> Flipkart was the second-largest revenue contributor.</div>
+    <div class="insight"><span>03</span> Nykaa had a comparatively smaller revenue contribution.</div>
+    <div class="insight"><span>04</span> Electronics was the leading revenue-generating category.</div>
+    <div class="insight"><span>05</span> Marketplace performance was compared across 2024 and 2025.</div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="section-label">GET IN TOUCH</div>
+  <h2 class="section-title">Let's Connect.</h2>
+  <p class="section-sub">Open to opportunities to learn, grow and contribute.</p>
+  <div class="contact-card">
+    <p>Email: <a href="mailto:shelkeswatik25@gmail.com">shelkeswatik25@gmail.com</a></p>
+    <p>GitHub: <a href="https://github.com/SWATishelkegithub" target="_blank" rel="noopener">github.com/SWATishelkegithub ↗</a></p>
+  </div>
+</section>
+
+<footer>
+  © 2026 Swati Shelke · Data Analyst Portfolio
+</footer>
+
+</div>
+</body>
+</html>
