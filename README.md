@@ -66,10 +66,10 @@ This project demonstrates an end-to-end data analytics workflow, from dataset ex
 ## Dashboard Preview
 
 ### 1. Executive Overview
-![Executive Overview](Dashboard_Screenshots/01_Executive_Overview.png)
+![Executive Overview](Executive%20Overview.png)
 
-### 2. Sales & Category Analysis
-![Sales & Category Analysis](Dashboard_Screenshots/02_Sales_Category_Analysis.png)
+### 2. Order & Customer Analysis
+![Order & Customer Analysis](Order%20%26%20Customer%20Analysis.png)
 
-### 3. Order & Customer Analysis
-![Order & Customer Analysis](Dashboard_Screenshots/03Order_Customer_Analysis.png)
+### 3. Sales & Category Analysis
+![Sales & Category Analysis](Sales%20%26%20Category%20Analysis.png)
