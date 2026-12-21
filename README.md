@@ -5,6 +5,13 @@ This project analyzes marketplace performance across Amazon, Flipkart, and Nykaa
 
 The project uses Python, PostgreSQL, and Power BI to perform data exploration, SQL analysis, and interactive dashboard reporting.
 
+## 📂 Dataset
+
+This project uses a simulated dataset containing
+50,000 marketplace orders from 2024–2025.
+
+[Download Dataset (CSV)](Dataset/marketplace_performance_simulated_50000_orders_2024_2025.csv)
+
 ## Project Objectives
 - Compare revenue and sales performance across marketplaces.
 - Analyze monthly and yearly revenue trends.
